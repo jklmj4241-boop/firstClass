@@ -48,6 +48,8 @@
                         <div class="mega-menu-column">
   <a class="mega-menu-heading" href="news.html">동화뉴스</a>
   <a href="campaign.html">광고 &amp; 캠페인</a>
+          <a href="campaign.html#events">이벤트</a>
+  <a href="campaign.html#events">이벤트</a>
   <a href="newsletter.html">뉴스레터</a>
 </div>
                         <div class="mega-menu-column">
@@ -144,39 +146,32 @@
 <article class="ad-gallery-card" data-year="2025"><div class="ad-gallery-image"><img src="https://img.youtube.com/vi/bSTsQcVTBRA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/bSTsQcVTBRA/hqdefault.jpg'" alt="배러텐션 광고 썸네일" loading="lazy"></div><div class="ad-gallery-copy"><h3>배러텐션</h3><time class="ad-gallery-date">2025년 05월</time><p>배러텐션</p></div></article>
 <article class="ad-gallery-card" data-year="2025"><div class="ad-gallery-image"><img src="https://img.youtube.com/vi/QFb2fEypdJc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/QFb2fEypdJc/hqdefault.jpg'" alt="배러레스트 광고 썸네일" loading="lazy"></div><div class="ad-gallery-copy"><h3>배러레스트</h3><time class="ad-gallery-date">2025년 05월</time><p>배러레스트</p></div></article>
 <article class="ad-gallery-card" data-year="2025"><div class="ad-gallery-image"><img src="https://img.youtube.com/vi/bSTsQcVTBRA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/bSTsQcVTBRA/hqdefault.jpg'" alt="배러텐션 광고 썸네일" loading="lazy"></div><div class="ad-gallery-copy"><h3>배러텐션</h3><time class="ad-gallery-date">2025년 05월</time><p>배러텐션</p></div></article></div>
-<section class="events-section campaign-events-section" aria-labelledby="events-title">
-  <div class="events-inner">
-    <div class="events-heading">
-      <h2 class="events-title" id="events-title">이벤트</h2>
+<section class="campaign-events-board" id="events" aria-labelledby="campaign-events-title">
+  <div class="campaign-events-inner">
+    <h2 id="campaign-events-title">이벤트</h2>
+    <div class="campaign-event-tabs" role="tablist" aria-label="이벤트 상태">
+      <button class="is-active" type="button" role="tab" aria-selected="true" aria-controls="campaign-event-current" data-event-tab="current">진행 중</button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="campaign-event-ended" data-event-tab="ended">종료</button>
     </div>
-    <div class="events-grid">
-      <article class="event-card">
-        <a class="event-image" href="campaign.html?event=01#campaign-event-01" aria-label="대한민국 일상을 채우는 활력을 자세히 보기">
-          <img src="img/Event01.png" alt="대한민국 일상을 채우는 활력을 캠페인 포스터" loading="lazy">
-        </a>
-        <div class="event-info">
-          <h3>대한민국 일상을 채우는 활력을</h3>
-          <p>2026.05.01 ~ 2026.05.31</p>
-        </div>
-      </article>
-      <article class="event-card">
-        <a class="event-image" href="campaign.html?event=02#campaign-event-02" aria-label="치킨 주문하고 제로 탄산 혜택까지 자세히 보기">
-          <img src="img/Event02.png" alt="치킨 주문하고 제로 탄산 혜택까지 이벤트 포스터" loading="lazy">
-        </a>
-        <div class="event-info">
-          <h3>치킨 주문하고 제로 탄산 혜택까지</h3>
-          <p>2026.06.01 ~ 2026.06.30</p>
-        </div>
-      </article>
-      <article class="event-card">
-        <a class="event-image" href="campaign.html?event=03#campaign-event-03" aria-label="여름휴가를 위한 특별한 이벤트 자세히 보기">
-          <img src="img/Event03.png" alt="여름휴가를 위한 특별한 이벤트 포스터" loading="lazy">
-        </a>
-        <div class="event-info">
-          <h3>여름휴가를 위한 특별한 이벤트</h3>
-          <p>2026.06.26 ~ 2026.07.02</p>
-        </div>
-      </article>
+    <div class="campaign-event-panel is-active" id="campaign-event-current" role="tabpanel">
+      <div class="campaign-event-grid">
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+      </div>
+    </div>
+    <div class="campaign-event-panel" id="campaign-event-ended" role="tabpanel" hidden>
+      <div class="campaign-event-grid">
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+        <article class="campaign-event-placeholder"><div class="campaign-event-placeholder-image" aria-label="이벤트 이미지 준비 중"></div><p>이벤트 이미지 준비 중</p></article>
+      </div>
     </div>
   </div>
 </section>
@@ -262,6 +257,9 @@
  });
  openFromAddress();
 })();
+</script>
+<script>
+(()=>{const tabs=[...document.querySelectorAll('[data-event-tab]')],panels=[...document.querySelectorAll('.campaign-event-panel')];tabs.forEach(tab=>tab.addEventListener('click',()=>{const target=tab.dataset.eventTab;tabs.forEach(item=>{const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));});panels.forEach(panel=>{const active=panel.id==='campaign-event-'+target;panel.classList.toggle('is-active',active);panel.hidden=!active;});}));})();
 </script>
 </main>
 
