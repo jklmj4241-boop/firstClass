@@ -79,3 +79,19 @@
 .investment-page .ir-pagination .pagination-arrow{border:0;background:transparent;color:#9298a1;font-size:24px}
 .investment-page .ir-pagination button:disabled{opacity:.45;cursor:default}
 @media(max-width:600px){.investment-page .ir-pagination{gap:6px}.investment-page .ir-pagination .pagination-numbers{gap:4px}.investment-page .ir-pagination button{width:34px;height:34px;font-size:14px}.investment-page .ir-pagination .pagination-number.is-active{font-size:19px}}
+
+/* IR 자료실: 상단 타이틀 배너 제거 후 콘텐츠부터 시작 */
+.investment-page .ir-overview{padding-top:72px}
+.investment-page .ir-hero{display:none}
+.investment-page .ir-pagination{display:flex;align-items:center;justify-content:center;gap:18px;margin:42px auto 0}
+.investment-page .ir-pagination button{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--text-primary);font:inherit;font-size:16px;cursor:pointer;transition:color .18s ease}
+.investment-page .ir-pagination .pagination-numbers{display:flex;align-items:center;gap:14px}
+.investment-page .ir-pagination .pagination-number{color:#626773;font-weight:500}
+.investment-page .ir-pagination .pagination-number.is-active{color:var(--text-primary);font-size:21px;font-weight:800}
+.investment-page .ir-pagination .pagination-arrow{color:#9298a1;font-size:24px;line-height:1}
+.investment-page .ir-pagination button:disabled{opacity:.35;cursor:default}
+.investment-page .ir-pagination .pagination-number:not(.is-active):hover{color:var(--text-primary);font-weight:700}
+.investment-page .ir-pagination button:focus-visible{outline:2px solid var(--text-primary);outline-offset:3px}
+.investment-page .ir-page-empty{margin:24px 0 0;padding:34px 20px;background:#f7f8fa;color:#626d7b;text-align:center;font-size:16px}
+.investment-page .ir-page-empty[hidden]{display:none}
+@media(max-width:600px){.investment-page .ir-pagination{gap:6px;margin-top:34px}.investment-page .ir-pagination .pagination-numbers{gap:4px}.investment-page .ir-pagination button{width:34px;height:34px;font-size:14px}.investment-page .ir-pagination .pagination-number.is-active{font-size:19px}.investment-page .ir-pagination .pagination-arrow{font-size:20px}}
