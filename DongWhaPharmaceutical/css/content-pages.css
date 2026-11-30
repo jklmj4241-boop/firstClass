@@ -2023,3 +2023,51 @@ body.news-detail-open{
  .rnd-page .rnd-strategy-layout{grid-template-columns:1fr;gap:28px}
  .rnd-page .rnd-strategy-image-placeholder{min-height:260px;aspect-ratio:16/9}
 }
+
+/* 기술혁신 네트워크: 8개 기관 버튼 표시와 모서리/호버 정리 */
+.rnd-page .rnd-network-points{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ gap:12px;
+}
+.rnd-page .rnd-network-points span{
+ box-sizing:border-box;
+ min-height:52px;
+ padding:14px 22px;
+ border:1px solid #dce3eb;
+ border-radius:12px!important;
+ background:#fff;
+ color:#194689!important;
+ font-size:15px!important;
+ line-height:1.5;
+ white-space:nowrap;
+ visibility:visible;
+ opacity:1;
+ transition:background-color .22s ease,color .22s ease,border-color .22s ease;
+}
+.rnd-page .rnd-network-points span:hover,
+.rnd-page .rnd-network-points span:focus-visible{
+ background:#194689!important;
+ border-color:#194689!important;
+ color:#fff!important;
+}
+/* 연구개발 전략: 왼쪽 이미지 영역 높이를 오른쪽 4개 항목에 맞춤 */
+.rnd-page .rnd-strategy-layout{
+ align-items:stretch;
+}
+.rnd-page .rnd-strategy-image-placeholder{
+ height:100%;
+ min-height:0;
+ aspect-ratio:auto;
+ align-self:stretch;
+ box-sizing:border-box;
+ border-radius:12px;
+}
+@media(max-width:800px){
+ .rnd-page .rnd-strategy-image-placeholder{
+  height:auto;
+  min-height:260px;
+  aspect-ratio:16/9;
+ }
+}
