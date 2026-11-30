@@ -1989,3 +1989,37 @@ body.news-detail-open{
 @media(prefers-reduced-motion:reduce){
  .rnd-page .rnd-strategy-items article{clip-path:none;opacity:1;transition:none}
 }
+
+/* 요청 반영: 중점 연구 방향 카드는 각진 모서리로 복원 */
+.rnd-page .rnd-focus-grid article{border-radius:0!important}
+/* 기술혁신 네트워크 기관 버튼 hover/focus */
+.rnd-page .rnd-network-points span{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ border-radius:0;
+ background:#fff;
+ color:var(--brand-secondary);
+ transition:background-color .22s ease,color .22s ease,border-color .22s ease;
+ cursor:default;
+}
+.rnd-page .rnd-network-points span:hover,
+.rnd-page .rnd-network-points span:focus-visible{
+ background:var(--brand-secondary);
+ border-color:var(--brand-secondary);
+ color:#fff;
+}
+/* 연구개발 전략 왼쪽 이미지 업로드 예정 영역 */
+.rnd-page .rnd-strategy-layout{grid-template-columns:.8fr 1.2fr;align-items:stretch;gap:70px}
+.rnd-page .rnd-strategy-image-placeholder{
+ width:100%;
+ min-height:430px;
+ aspect-ratio:4/5;
+ background:#e9edf2;
+ border:1px solid #dce2e9;
+ border-radius:0;
+}
+@media(max-width:800px){
+ .rnd-page .rnd-strategy-layout{grid-template-columns:1fr;gap:28px}
+ .rnd-page .rnd-strategy-image-placeholder{min-height:260px;aspect-ratio:16/9}
+}
