@@ -95,3 +95,7 @@
 .investment-page .ir-page-empty{margin:24px 0 0;padding:34px 20px;background:#f7f8fa;color:#626d7b;text-align:center;font-size:16px}
 .investment-page .ir-page-empty[hidden]{display:none}
 @media(max-width:600px){.investment-page .ir-pagination{gap:6px;margin-top:34px}.investment-page .ir-pagination .pagination-numbers{gap:4px}.investment-page .ir-pagination button{width:34px;height:34px;font-size:14px}.investment-page .ir-pagination .pagination-number.is-active{font-size:19px}.investment-page .ir-pagination .pagination-arrow{font-size:20px}}
+
+/* 투자정보: 장식용 대각선 화살표 제거 */
+.investment-page .ir-tabs a b,
+.investment-page .ir-panel-arrow{display:none!important}
