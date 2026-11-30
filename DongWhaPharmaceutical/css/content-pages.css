@@ -2202,3 +2202,20 @@ body.news-detail-open{
  .campaign-detail-content .campaign-detail-group p,
  .campaign-detail-content .campaign-detail-group li{font-size:14px}
 }
+
+
+/* 캠페인 이벤트 3종 목록 복구 및 포스터 크기 조정 */
+.campaign-event-index{padding:56px 0 64px;background:#fff}
+.campaign-event-index-inner{width:min(1200px,calc(100% - 48px));margin:0 auto}
+.campaign-event-index h2{margin:0 0 26px;color:var(--text-primary);font-size:30px;font-weight:700;letter-spacing:-.04em}
+.campaign-event-index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.campaign-event-index-card{display:block;min-width:0;background:#fff;border:1px solid #e1e6ed;color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+.campaign-event-index-card:hover{border-color:#194689;box-shadow:0 10px 24px rgba(23,43,73,.08);transform:translateY(-3px)}
+.campaign-event-index-image{display:flex;align-items:center;justify-content:center;height:168px;padding:10px;background:#f4f6f8;overflow:hidden}
+.campaign-event-index-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.campaign-event-index-copy{display:flex;flex-direction:column;gap:8px;padding:17px 18px 19px}
+.campaign-event-index-copy strong{font-size:16px;line-height:1.5;color:var(--text-primary);font-weight:700}
+.campaign-event-index-copy small{font-size:13px;color:#718096}
+.campaign-detail-image{display:block;width:auto;max-width:min(420px,100%);height:auto;max-height:420px;object-fit:contain;margin:0 auto 30px;background:transparent}
+@media(max-width:850px){.campaign-event-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.campaign-event-index{padding:40px 0 48px}.campaign-event-index-inner{width:calc(100% - 36px)}.campaign-event-index h2{font-size:25px}.campaign-event-index-grid{grid-template-columns:1fr;gap:16px}.campaign-event-index-image{height:155px}.campaign-detail-image{max-width:min(300px,100%);max-height:360px}}
