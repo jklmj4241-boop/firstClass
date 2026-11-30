@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="동화약품의 진행 중인 이벤트와 이벤트 소식을 소개합니다.">
+<title>이벤트 | 동화약품</title>
+<link rel="stylesheet" href="../css/default.css">
+<link rel="stylesheet" href="../font/css/pretendardvariable.css">
+<link rel="stylesheet" href="css/main.css?v=20261126-8">
+<link rel="stylesheet" href="css/content-pages.css?v=20261130-event-page">
+<style>
+.event-page-main{background:#fff;min-height:55vh}
+.event-page-main .campaign-event-index{padding:76px 0 100px}
+.event-page-main .campaign-event-index-inner{width:min(1200px,calc(100% - 48px))}
+.event-page-main #event-page-title{margin:0 0 34px;font-size:clamp(32px,3vw,42px)}
+.event-page-main .campaign-event-tabs{margin-bottom:34px}
+.event-page-main .campaign-event-index-grid{gap:clamp(28px,5.1vw,72px)}
+.event-page-main .campaign-event-index-card{border:0;background:#fff}
+.event-page-main .campaign-event-index-image{height:auto;aspect-ratio:403 / 540;padding:0;border:1px solid var(--border-default);border-radius:20px;background:#f7f7f7}
+.event-page-main .campaign-event-index-image img{object-fit:cover}
+.event-page-main .campaign-event-index-copy{padding:16px 0 0;gap:4px}
+.event-page-main .campaign-event-index-copy strong{font-size:clamp(17px,1.15vw,22px);font-weight:500}
+.event-page-main .campaign-event-index-copy small{font-size:clamp(15px,1vw,18px);color:var(--text-primary)}
+.event-empty-message{padding:60px 0;text-align:center;color:#7b8491}
+@media(max-width:850px){.event-page-main .campaign-event-index-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
+@media(max-width:580px){.event-page-main .campaign-event-index{padding:48px 0 64px}.event-page-main .campaign-event-index-inner{width:calc(100% - 36px)}.event-page-main .campaign-event-index-grid{grid-template-columns:1fr;gap:24px}}
+</style>
+</head>
+<body>
+<div id="wrap" class="content-page">
+<header class="site-header">
+            <div class="header-utility">
+                <div class="header-inner utility-inner">
+                    <div class="utility-links">
+                        <a href="recruitment.html">채용</a>
+                        <a href="investment.html">투자정보</a>
+                        <a href="customer-support.html">고객지원</a>
+                    </div>
+                </div>
+            </div>
+            <div class="header-main">
+                <div class="header-inner main-inner">
+                    <a class="brand-logo" href="index.html" aria-label="동화약품 홈"><img src="img/Logo.png" alt="동화약품"></a>
+                    <nav class="main-nav" aria-label="주요 메뉴">
+                        <a href="#company">동화약품</a>
+                        <a href="product.html">제품</a>
+                        <a href="rnd.html">연구개발</a>
+                        <a href="esg.html">지속가능경영</a>
+                    </nav>
+                    <div class="header-right">
+                        <div class="header-actions">
+                            <a class="header-action accent" href="product.html">제품 찾기</a>
+                            <a class="header-action" href="pharmacy.html">약국 찾기</a>
+                        </div>
+                        <button class="mobile-menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="mega-menu" aria-label="메뉴 서브메뉴">
+                    <div class="mega-menu-inner">
+                        <div class="mega-menu-column">
+  <a class="mega-menu-heading" href="news.html">동화뉴스</a>
+  <a href="campaign.html">광고 &amp; 캠페인</a>
+          <a href="event.html">이벤트</a>
+          <a href="newsletter.html">뉴스레터</a>
+</div>
+                        <div class="mega-menu-column">
+                            <a href="product.html#new-products">신제품</a>
+<a href="product.html#general-medicine">일반의약품</a>
+<a href="product.html#prescription-medicine">전문의약품</a>
+<a href="product.html#health-lifestyle">건강 · 생활</a>
+<a href="product.html#other-products">기타</a>
+                        </div>
+                        <div class="mega-menu-column">
+  <a class="mega-menu-heading" href="rnd.html">R&amp;D 소개</a>
+  <a href="rnd.html#research-achievements">연구성과</a>
+  <a href="rnd.html#research-strategy">연구개발 전략</a>
+  <a href="rnd.html#research-network">기술혁신 네트워크</a>
+  <a href="rnd.html#global-research">글로벌 동화</a>
+</div>
+                        <div class="mega-menu-column">
+                            <a class="mega-menu-heading" href="esg.html">ESG 철학 및 체계</a>
+                            <a href="#environment-safety">환경 • 안전보건</a>
+                            <a href="#human-rights-ethics">인권 • 윤리경영</a>
+                            <a href="#social-contribution">사회공헌</a>
+                            <a href="#governance-privacy">지배구조 • 정보보호</a>
+                        </div>
+                    </div>
+                </div>
+                <nav class="mobile-menu" id="mobile-menu" aria-label="모바일 주요 메뉴" hidden>
+                    <a href="#company">동화약품</a>
+          <a href="news.html">동화뉴스</a>
+          <a href="campaign.html">광고 &amp; 캠페인</a>
+          <a href="event.html">이벤트</a>
+          <a href="newsletter.html">뉴스레터</a>
+                    <a href="product.html">제품</a>
+                    <a href="rnd.html">연구개발</a>
+          <a href="rnd.html">R&amp;D 소개</a>
+          <a href="rnd.html#research-achievements">연구성과</a>
+          <a href="rnd.html#research-strategy">연구개발 전략</a>
+          <a href="rnd.html#research-network">기술혁신 네트워크</a>
+          <a href="rnd.html#global-research">글로벌 동화</a>
+                    <a href="esg.html">ESG 철학 및 체계</a>
+                    <a href="esg.html">지속가능경영</a>
+                    <a href="recruitment.html">채용</a>
+                    <a href="investment.html">투자정보</a>
+                    <a href="customer-support.html">고객지원</a>
+                    <a href="product.html">제품 찾기</a>
+                    <a href="pharmacy.html">약국 찾기</a>
+                </nav>
+            </div>
+        </header>
+<main class="event-page-main">
+  <section class="campaign-event-index" aria-labelledby="event-page-title">
+    <div class="campaign-event-index-inner">
+      <h1 id="event-page-title">이벤트</h1>
+      <div class="campaign-event-tabs" role="tablist" aria-label="이벤트 상태">
+        <button class="is-active" type="button" role="tab" aria-selected="true" aria-controls="event-current" data-event-tab="current">진행 중</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="event-ended" data-event-tab="ended">종료</button>
+      </div>
+      <div class="campaign-event-panel is-active" id="event-current" role="tabpanel">
+        <div class="campaign-event-index-grid">
+          <a class="campaign-event-index-card" href="event.html?event=01#event-01" data-event-detail="01">
+            <span class="campaign-event-index-image"><img src="img/Event01.png" alt="대한민국 일상을 채우는 활력을 캠페인 포스터"></span>
+            <span class="campaign-event-index-copy"><strong>대한민국 일상을 채우는 활력을</strong><small>2026.05.01 ~ 2026.05.31</small></span>
+          </a>
+          <a class="campaign-event-index-card" href="event.html?event=02#event-02" data-event-detail="02">
+            <span class="campaign-event-index-image"><img src="img/Event02.png" alt="치킨 주문하고 제로 탄산 혜택까지 이벤트 포스터"></span>
+            <span class="campaign-event-index-copy"><strong>치킨 주문하고 제로 탄산 혜택까지</strong><small>2026.06.01 ~ 2026.06.30</small></span>
+          </a>
+          <a class="campaign-event-index-card" href="event.html?event=03#event-03" data-event-detail="03">
+            <span class="campaign-event-index-image"><img src="img/Event03.png" alt="여름휴가를 위한 특별한 이벤트 포스터"></span>
+            <span class="campaign-event-index-copy"><strong>여름휴가를 위한 특별한 이벤트</strong><small>2026.06.26 ~ 2026.07.02</small></span>
+          </a>
+        </div>
+      </div>
+      <div class="campaign-event-panel" id="event-ended" role="tabpanel" hidden>
+        <p class="event-empty-message">종료된 이벤트가 없습니다.</p>
+      </div>
+    </div>
+  </section>
+  <div id="event-detail-source" hidden><section class="campaign-feature-list" aria-label="이벤트 상세 내용">
+<div class="campaign-feature-inner">
+<article class="campaign-feature-item" id="event-01">
+<div class="campaign-feature-visual"><img src="img/Event01.png" alt="동화약품 광복절 특별 캠페인 포스터"></div>
+<div class="campaign-feature-copy">
+<h2>🇰🇷 소화제 사고 기부하세요! 동화약품 광복절 특별 캠페인</h2>
+<p>129년을 이어온 '동화정신'</p>
+<p>독립운동의 숨은 연락책이었던 '서울 연통부', 그 역사의 중심에 있었던 동화약품(동화약방).</p>
+<p>활명수 판매 수익으로 임시정부에 독립 자금을 조달하던 숭고한 헌신.</p>
+<p>그 정신을 이어받아 동화약품이 제79주년 광복절을 맞아 특별한 캠페인을 진행합니다!</p>
+<p>8월 12일부터 8월 24일까지 네이버스토어에서 까스활, 소다활, 편안활 스트롱 구매 시 수익금 1%를 기부합니다.</p>
+<p>태극기, 대한민국 타이포그래피, 무궁화, 그리고 동화약품의 부채표가 담긴 한정판 키캡키링 증정까지!</p>
+<p>속 시원한 '활(活)'력도 챙기고, 독립유공자 후손분들을 위한 따뜻한 기부에도 동참할 수 있는 기회! 절대 놓치지 마세요.</p>
+</div>
+</article>
+<article class="campaign-feature-item" id="event-02">
+<div class="campaign-feature-visual"><img src="img/Event02.png" alt="치킨 주문하고 제로 탄산 혜택까지 이벤트 포스터"></div>
+<div class="campaign-feature-copy">
+<h2>치킨 주문하고 제로 탄산 혜택까지</h2>
+<p>치킨과 함께 즐기는 제로 탄산의 조합을 소개하는 이벤트입니다.</p>
+</div>
+</article>
+<article class="campaign-feature-item" id="event-03">
+<div class="campaign-feature-visual"><img src="img/Event03.png" alt="여름휴가를 위한 특별한 이벤트 포스터"></div>
+<div class="campaign-feature-copy">
+<h2>여름휴가를 위한 특별한 이벤트</h2>
+<p>여름 휴가 때 어디로 떠날지 다들 정하셨나요?</p>
+<p>국내도 해외도 무계획 집콕도 OK! 휴가지 공유하고 선물 받아가세요!</p>
+<p>올여름 여행 필수템이 되어줄 부채표 드링크! 속편한 까스활, 미인활과 함께 시원하게~ 상큼한 비타천플러스로 활력있게 우리 같이 여행 떠나보자 GO!</p>
+<p>이벤트 참여만 해도 편의점 상품권도 쏜다 GO!</p>
+<div class="campaign-detail-group"><h3>이벤트 기간</h3><p>6월 26일(월) ~ 7월 2일(일)</p></div>
+<div class="campaign-detail-group"><h3>참여방법</h3><p>올여름 가고 싶은 휴가지와 가고 싶은 이유 댓글로 남기기!</p></div>
+<div class="campaign-detail-group"><h3>경품</h3><ul><li>부채표 드링크 (20명): 까스활(30병) + 미인활(30병) + 비타천플러스(30병) 구성</li><li>참가상 (30명): 편의점 상품권 3만원권 (GS25 / CU 랜덤 발송)</li></ul></div>
+<div class="campaign-detail-group"><h3>당첨자 발표</h3><p>7월 7일(금)</p><p>*부채표 드링크 경품 배송 관련 내용은 별도 안내 예정</p></div>
+<div class="campaign-detail-group"><h3>유의사항</h3><ul><li>이벤트 중복 참여는 불가합니다.</li><li>추후 드링크 제품 이벤트 당첨 시 수집된 주소지가 직장 주소지가 아닌 자택 등의 다른 주소지일 경우 당첨이 취소될 수 있습니다.</li><li>수집된 개인정보는 경품 발송 목적으로만 활용될 예정이며 이벤트 종료 후 파기될 예정입니다.</li><li>당첨자 발표 이후 1주일 이내 발송 정보 입력 및 제출하지 않은 경우 당첨이 취소될 수 있습니다.</li></ul></div>
+</div>
+</article>
+</div></section></div>
+</main>
+<script>
+(()=> {
+ const tabs=[...document.querySelectorAll('[data-event-tab]')];
+ const panels=[...document.querySelectorAll('.campaign-event-panel')];
+ tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  const target=tab.dataset.eventTab;
+  tabs.forEach(item=>{
+   const active=item===tab;
+   item.classList.toggle('is-active',active);
+   item.setAttribute('aria-selected',String(active));
+  });
+  panels.forEach(panel=>{
+   const active=panel.id==='event-'+target;
+   panel.hidden=!active;
+   panel.classList.toggle('is-active',active);
+  });
+ }));
+})();
+</script>
+<script>
+/* 이벤트 카드에서 뉴스 상세보기와 같은 모달 상세를 엽니다. */
+(()=>{
+ const articles=[...document.querySelectorAll('#event-detail-source .campaign-feature-item')];
+ const overlay=document.createElement('div');
+ overlay.className='news-detail-overlay campaign-detail-overlay';
+ overlay.hidden=true;
+ overlay.innerHTML='<section class="news-detail-panel campaign-detail-panel" role="dialog" aria-modal="true" aria-labelledby="campaign-detail-title"><button type="button" class="news-detail-close" aria-label="상세 닫기">×</button><div class="news-detail-content campaign-detail-content"></div></section>';
+ document.body.appendChild(overlay);
+ const content=overlay.querySelector('.campaign-detail-content');
+ function closeDetail(updateAddress=true){
+  overlay.hidden=true;
+  document.body.classList.remove('news-detail-open');
+  document.documentElement.classList.remove('news-detail-open');
+  if(updateAddress){
+   const params=new URLSearchParams(location.search);
+   params.delete('event');
+   const query=params.toString();
+   history.replaceState(null,'',location.pathname+(query?'?'+query:''));
+  }
+ }
+ function openDetail(id){
+  const article=articles.find(item=>item.id==='event-'+id);
+  if(!article)return;
+  content.innerHTML='';
+  const copy=article.querySelector('.campaign-feature-copy');
+  const heading=document.createElement('h2');
+  heading.id='campaign-detail-title';
+  heading.textContent=copy.querySelector('h2')?.textContent.trim()||'이벤트';
+  const meta=document.createElement('p');
+  meta.className='news-detail-meta';
+  meta.textContent='이벤트';
+  content.append(meta,heading);
+  const image=article.querySelector('.campaign-feature-visual img');
+  if(image){
+   const lead=document.createElement('img');
+   lead.className='news-detail-image campaign-detail-image';
+   lead.src=image.getAttribute('src');
+   lead.alt=image.alt||heading.textContent;
+   content.appendChild(lead);
+  }
+  [...copy.children].forEach(node=>{
+   if(node.tagName==='H2')return;
+   const clone=node.cloneNode(true);
+   if(clone.tagName==='P')clone.classList.add('news-detail-paragraph');
+   content.appendChild(clone);
+  });
+  overlay.hidden=false;
+  document.body.classList.add('news-detail-open');
+  document.documentElement.classList.add('news-detail-open');
+  overlay.querySelector('.news-detail-close').focus();
+ }
+ document.querySelectorAll('[data-event-detail]').forEach(link=>{
+  link.addEventListener('click',event=>{
+   event.preventDefault();
+   const id=link.dataset.eventDetail;
+   history.pushState(null,'',location.pathname+'?event='+id+'#event-'+id);
+   openDetail(id);
+  });
+ });
+ overlay.querySelector('.news-detail-close').addEventListener('click',()=>closeDetail());
+ overlay.addEventListener('click',event=>{if(event.target===overlay)closeDetail();});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!overlay.hidden)closeDetail();});
+ window.addEventListener('popstate',()=>{
+  const id=new URLSearchParams(location.search).get('event');
+  if(id)openDetail(id); else closeDetail(false);
+ });
+ const params=new URLSearchParams(location.search);
+ const hashMatch=location.hash.match(/event-(0[1-3])/);
+ const initial=params.get('event')||hashMatch?.[1];
+ if(initial)openDetail(initial);
+})();
+</script>
+<footer class="site-footer">
+      <div class="footer-partners" aria-label="동화약품 관련 브랜드 및 인증">
+        <div class="footer-partners-inner">
+          <img src="img/Sublogo01.png" alt="가족친화 우수기업">
+          <img src="img/Sublogo02.png" alt="CP AA등급">
+          <img src="img/Sublogo03.png" alt="국민생활건강캠페인">
+          <span class="footer-partners-divider" aria-hidden="true"></span>
+          <img src="img/Sublogo04.png" alt="활명수">
+          <img src="img/Sublogo07.png" alt="잇치">
+          <img src="img/Sublogo05.png" alt="큐립">
+          <img src="img/Sublogo06.png" alt="동화 eMall 약국전용">
+        </div>
+      </div>
+      <div class="footer-main">
+        <div class="footer-main-inner">
+          <span class="footer-logo" href="index.html" aria-label="동화약품 홈">
+            <img src="img/Logo.png" alt="동화약품">
+          </span>
+          <div class="footer-company-info">
+            <p>04516 서울특별시 중구 서소문로9길 20, 빌딩 1897 대표이사 : 윤준하, 윤인호</p>
+            <p>Tel : 02-2021-9300 Mail : dongwha@dong-wha.co.kr 사업자등록번호 : 110-81-00102</p>
+            <p>Copyright(c) DONG WHA PHARM. CO. LTD.</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-policy-links">
+              <span>개인정보 처리방침</span>
+              <span>이용약관</span>
+              <span>고객지원</span>
+            </div>
+            <span class="footer-family-link">FAMILY SITE</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+</div>
+<script>
+const headerMain=document.querySelector('.header-main');
+const toggle=document.querySelector('.mobile-menu-toggle');
+const mobileMenu=document.querySelector('#mobile-menu');
+const desktop=window.matchMedia('(min-width: 1025px)');
+if(toggle){
+ toggle.addEventListener('click',()=>{
+  if(desktop.matches){
+   const opened=headerMain.classList.toggle('mega-menu-open');
+   toggle.setAttribute('aria-expanded',String(opened));
+  }else{
+   const opened=toggle.getAttribute('aria-expanded')==='true';
+   toggle.setAttribute('aria-expanded',String(!opened));
+   mobileMenu.hidden=opened;
+  }
+ });
+}
+if(mobileMenu) mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+ mobileMenu.hidden=true; toggle.setAttribute('aria-expanded','false');
+}));
+</script>
+</body>
+</html>
