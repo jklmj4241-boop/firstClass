@@ -2090,3 +2090,7 @@ body.news-detail-open{
 @media(max-width:800px){
  .rnd-page .rnd-strategy-image-placeholder img{min-height:260px}
 }
+
+/* 연구개발 카드의 자세히 보기 화살표 숨김 */
+.rnd-page .rnd-focus-grid article a b,
+.rnd-page .rnd-focus-grid article a::after{display:none!important;content:none!important}
