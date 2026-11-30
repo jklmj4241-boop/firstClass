@@ -2219,3 +2219,14 @@ body.news-detail-open{
 .campaign-detail-image{display:block;width:auto;max-width:min(420px,100%);height:auto;max-height:420px;object-fit:contain;margin:0 auto 30px;background:transparent}
 @media(max-width:850px){.campaign-event-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.campaign-event-index{padding:40px 0 48px}.campaign-event-index-inner{width:calc(100% - 36px)}.campaign-event-index h2{font-size:25px}.campaign-event-index-grid{grid-template-columns:1fr;gap:16px}.campaign-event-index-image{height:155px}.campaign-detail-image{max-width:min(300px,100%);max-height:360px}}
+
+
+/* ESG 세 가지 약속 섹션: 페이지 전체 폭의 흰색 배경으로 통일 */
+.esg-overview-page .esg-overview-pillars{
+  width:100%;
+  max-width:none;
+  margin-left:0;
+  margin-right:0;
+  background:#fff !important;
+  box-sizing:border-box;
+}
