@@ -19,6 +19,12 @@
 .event-page-main .campaign-event-index-card{border:0;background:#fff}
 .event-page-main .campaign-event-index-image{height:auto;aspect-ratio:403 / 540;padding:0;border:1px solid var(--border-default);border-radius:20px;background:#f7f7f7}
 .event-page-main .campaign-event-index-image img{object-fit:cover}
+.event-page-main .campaign-event-placeholder{cursor:default}
+.event-page-main .campaign-event-placeholder-image{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#f4f6f8;border:1px dashed #cbd3dc;color:#8a96a5}
+.event-page-main .campaign-event-placeholder-mark{display:grid;place-items:center;width:64px;height:64px;border:1px solid #cbd3dc;border-radius:50%;font-size:42px;font-weight:300;line-height:1;color:#8a96a5}
+.event-page-main .campaign-event-placeholder-label{font-size:13px;font-weight:600;letter-spacing:.16em;color:#8a96a5}
+.event-page-main .campaign-event-placeholder .campaign-event-index-copy strong{color:#6f7884}
+.event-page-main .campaign-event-placeholder .campaign-event-index-copy small{color:#9aa3ae}
 .event-page-main .campaign-event-index-copy{padding:16px 0 0;gap:4px}
 .event-page-main .campaign-event-index-copy strong{font-size:clamp(17px,1.15vw,22px);font-weight:500}
 .event-page-main .campaign-event-index-copy small{font-size:clamp(15px,1vw,18px);color:var(--text-primary)}
@@ -136,6 +142,13 @@
             <span class="campaign-event-index-image"><img src="img/Event03.png" alt="여름휴가를 위한 특별한 이벤트 포스터"></span>
             <span class="campaign-event-index-copy"><strong>여름휴가를 위한 특별한 이벤트</strong><small>2026.06.26 ~ 2026.07.02</small></span>
           </a>
+          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="새로운 이벤트 준비 중">
+            <span class="campaign-event-index-image campaign-event-placeholder-image">
+              <span class="campaign-event-placeholder-mark" aria-hidden="true">+</span>
+              <span class="campaign-event-placeholder-label">NEW EVENT</span>
+            </span>
+            <span class="campaign-event-index-copy"><strong>새로운 이벤트가 준비 중입니다</strong><small>COMING SOON</small></span>
+          </div>
         </div>
       </div>
       <div class="campaign-event-panel" id="event-ended" role="tabpanel" hidden>
