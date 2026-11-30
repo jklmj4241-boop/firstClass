@@ -2167,3 +2167,15 @@ body.news-detail-open{
  position:relative;
  z-index:1;
 }
+
+/* 메인 이벤트에서 연결되는 광고 & 캠페인 상세 */
+.campaign-feature-list{padding:12px 0 72px;background:#fff}
+.campaign-feature-inner{width:min(1200px,calc(100% - 48px));margin:0 auto}
+.campaign-feature-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,64px);padding:44px 0;border-bottom:1px solid #dfe4ea;scroll-margin-top:28px}
+.campaign-feature-visual{display:flex;align-items:center;justify-content:center;min-width:0;min-height:280px;background:#f4f6f8;overflow:hidden}
+.campaign-feature-visual img{display:block;width:100%;height:100%;max-height:420px;object-fit:contain;object-position:center}
+.campaign-feature-copy{min-width:0}
+.campaign-feature-date{display:block;margin-bottom:14px;color:var(--brand-primary);font-size:14px;font-weight:600}
+.campaign-feature-copy h2{margin:0 0 18px;color:var(--text-primary);font-size:clamp(24px,2.6vw,34px);font-weight:700;line-height:1.35;letter-spacing:-.04em}
+.campaign-feature-copy p{margin:0;color:#596575;font-size:17px;line-height:1.8;word-break:keep-all}
+@media(max-width:700px){.campaign-feature-list{padding:0 0 48px}.campaign-feature-inner{width:calc(100% - 36px)}.campaign-feature-item{grid-template-columns:1fr;gap:20px;padding:28px 0}.campaign-feature-visual{min-height:220px}.campaign-feature-visual img{max-height:320px}.campaign-feature-copy h2{font-size:24px}.campaign-feature-copy p{font-size:15px}}
