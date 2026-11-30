@@ -116,7 +116,7 @@
 <a href="#rnd-focus">중점 연구 방향</a><a href="#research-achievements">연구성과</a><a href="#research-strategy">연구개발 전략</a><a href="#research-network">기술혁신 네트워크</a><a href="#global-research">글로벌 동화</a>
 </div></nav>
 <section class="rnd-focus-section" id="rnd-focus"><div class="rnd-content">
-<p class="rnd-kicker">RESEARCH FOCUS</p><h2>연구개발의 핵심 방향</h2>
+<h2>연구개발의 핵심 방향</h2>
 <p class="rnd-section-intro">동화약품이 소개한 연구개발 전략을 바탕으로 핵심 연구 방향을 살펴봅니다.</p>
 <div class="rnd-focus-grid">
 <article><span>01</span><h3>혁신 신약</h3><p>새로운 작용기전과 치료 가능성을 탐색해 미래 제약시장을 이끌 신약 개발을 추진합니다.</p><a href="#research-strategy">자세히 보기 <b aria-hidden="true">↗</b></a></article>
@@ -175,12 +175,12 @@
   <h2>글로벌 동화</h2>
   <p>동화약품은 해외 기업과의 파트너십 및 제품 협력을 통해 국내외 시장과 연결되어 있습니다. 국가별 파트너와 제품 협력 사례를 통해 글로벌 사업 네트워크를 넓혀가고 있습니다.</p>
   <div class="rnd-global-grid">
-   <article><span>DENMARK</span><h3>LEO Pharma</h3><p>후시딘 연고·겔·밴드·크림 등</p></article>
-   <article><span>GERMANY</span><h3>DR. KADE · Henkel</h3><p>포스테리산, 홈매트·홈키파 등</p></article>
-   <article><span>UNITED STATES</span><h3>Organon · Pfizer</h3><p>레메론, 프리스틱 등</p></article>
-   <article><span>ITALY</span><h3>Menarini</h3><p>메녹틸정</p></article>
-   <article><span>JAPAN</span><h3>SATO · TEIJIN · ZERIA · Daiichi Sankyo</h3><p>잇치액, 아프타치정, 미니온플라스타, 록소닌정 등</p></article>
-   <article><span>CHINA</span><h3>MEBO</h3><p>미보연고</p></article>
+   <article><h3>LEO Pharma</h3><p>후시딘 연고·겔·밴드·크림 등</p></article>
+   <article><h3>DR. KADE · Henkel</h3><p>포스테리산, 홈매트·홈키파 등</p></article>
+   <article><h3>Organon · Pfizer</h3><p>레메론, 프리스틱 등</p></article>
+   <article><h3>Menarini</h3><p>메녹틸정</p></article>
+   <article><h3>SATO · TEIJIN · ZERIA · Daiichi Sankyo</h3><p>잇치액, 아프타치정, 미니온플라스타, 록소닌정 등</p></article>
+   <article><h3>MEBO</h3><p>미보연고</p></article>
   </div>
  </div>
 </section>
@@ -241,6 +241,23 @@ if(toggle){
 if(mobileMenu) mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
  mobileMenu.hidden=true; toggle.setAttribute('aria-expanded','false');
 }));
+</script>
+<script>
+(()=>{
+ const section=document.querySelector('.rnd-strategy-section');
+ if(!section)return;
+ const items=[...section.querySelectorAll('.rnd-strategy-items article')];
+ if(!('IntersectionObserver' in window)){items.forEach(item=>item.classList.add('is-visible'));return;}
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    items.forEach((item,index)=>{item.style.setProperty('--strategy-order',index);item.classList.add('is-visible');});
+    observer.disconnect();
+   }
+  });
+ },{threshold:.18});
+ observer.observe(section);
+})();
 </script>
 </body>
 </html>
