@@ -2071,3 +2071,8 @@ body.news-detail-open{
   aspect-ratio:16/9;
  }
 }
+
+/* 연구개발 전략 오른쪽 4개 텍스트 항목: 노란색 표시된 둥근 모서리 제거 */
+.rnd-page .rnd-strategy-items article{
+ border-radius:0!important;
+}
