@@ -2136,3 +2136,12 @@ body.news-detail-open{
 .esg-overview-commitment-list p{margin:0;color:#657184;font-size:16px;line-height:1.8;word-break:keep-all}
 @media(max-width:850px){.esg-overview-hero{min-height:420px}.esg-overview-hero-inner{padding:82px 0}.esg-overview-philosophy-grid{grid-template-columns:1fr;gap:34px}.esg-overview-pillar-grid{grid-template-columns:1fr}.esg-overview-pillar{min-height:260px}.esg-overview-heading-row{align-items:start;flex-direction:column}}
 @media(max-width:600px){.esg-overview-container{width:calc(100% - 36px)}.esg-overview-hero{min-height:370px}.esg-overview-hero-inner{padding:68px 0}.esg-overview-hero h1{font-size:42px}.esg-overview-hero-copy{font-size:15px}.esg-overview-philosophy,.esg-overview-pillars,.esg-overview-commitments{padding:68px 0 76px}.esg-overview-philosophy-copy p:not(.esg-overview-lead){font-size:14px}.esg-overview-pillar{padding:27px 24px 30px}.esg-overview-pillar p,.esg-overview-commitment-list p{font-size:14px}.esg-overview-commitment-list article{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:23px 0}.esg-overview-commitment-list h3{font-size:18px}.esg-overview-heading-row>p{font-size:14px}}
+
+
+/* 연구개발 전략: 항목이 위에서 아래로 천천히 순차 노출되도록 조정 */
+.rnd-page .rnd-strategy-items article{
+ transition:
+  clip-path 1.15s cubic-bezier(.22,.75,.25,1),
+  opacity .9s ease;
+ transition-delay:calc(var(--strategy-order,0) * .55s);
+}
