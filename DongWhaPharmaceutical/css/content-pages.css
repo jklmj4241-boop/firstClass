@@ -2145,3 +2145,25 @@ body.news-detail-open{
   opacity .9s ease;
  transition-delay:calc(var(--strategy-order,0) * .55s);
 }
+
+
+/* 지속가능경영: 카드 섹션 왼쪽 여백만 흰색으로 분리 */
+.esg-overview-pillars{
+ position:relative;
+ isolation:isolate;
+}
+.esg-overview-pillars::before{
+ content:"";
+ position:absolute;
+ z-index:0;
+ top:0;
+ bottom:0;
+ left:0;
+ width:max(32px, calc((100% - 1320px) / 2));
+ background:#fff;
+ pointer-events:none;
+}
+.esg-overview-pillars > .esg-overview-container{
+ position:relative;
+ z-index:1;
+}
