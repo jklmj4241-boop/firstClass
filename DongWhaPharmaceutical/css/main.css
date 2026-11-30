@@ -877,6 +877,10 @@ a {
 }
 .event-card {
     min-width: 0;
+    transition: transform 0.3s ease;
+}
+.event-card:hover {
+    transform: translateY(-4px);
 }
 .event-image {
     display: block;
@@ -894,7 +898,8 @@ a {
     object-fit: cover;
     transition: transform 0.3s ease;
 }
-.event-image:hover img {
+.event-card:hover .event-image img,
+.event-card:focus-within .event-image img {
     transform: scale(1.025);
 }
 .event-info {
