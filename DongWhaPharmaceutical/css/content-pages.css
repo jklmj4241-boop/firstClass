@@ -2187,3 +2187,18 @@ body.news-detail-open{
 .campaign-detail-group p{margin:0 0 7px;color:#596575;font-size:16px;line-height:1.8;word-break:keep-all}
 .campaign-detail-group ul{margin:0;padding-left:20px;color:#596575;font-size:16px;line-height:1.85;word-break:keep-all}
 .campaign-detail-group li+li{margin-top:6px}
+
+
+/* 캠페인 상세: 뉴스 페이지와 동일한 모달형 상세보기 */
+.campaign-feature-list{display:none!important}
+.campaign-detail-overlay{z-index:2100}
+.campaign-detail-panel{width:min(900px,100%)!important}
+.campaign-detail-content .campaign-detail-group{margin-top:24px}
+.campaign-detail-content .campaign-detail-group h3{font-size:17px}
+.campaign-detail-content .campaign-detail-group p,
+.campaign-detail-content .campaign-detail-group li{font-size:15px;line-height:1.9}
+.campaign-detail-image{display:block;width:100%;height:auto;max-height:none;object-fit:contain;margin:0 auto 30px;background:transparent}
+@media(max-width:600px){
+ .campaign-detail-content .campaign-detail-group p,
+ .campaign-detail-content .campaign-detail-group li{font-size:14px}
+}
