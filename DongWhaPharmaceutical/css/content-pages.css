@@ -2243,7 +2243,7 @@ body.news-detail-open{
 .campaign-event-panel[hidden]{display:none!important}
 .campaign-event-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 20px}
 .campaign-event-placeholder{min-width:0}
-.campaign-event-placeholder-image{width:100%;aspect-ratio:16/9;border:1px solid #e1e5ea;border-radius:10px;background:#f3f5f7}
+.campaign-event-placeholder-image{width:100%;aspect-ratio:2.35/1;border:1px solid #e1e5ea;border-radius:10px;background:#f3f5f7}
 .campaign-event-placeholder p{margin:12px 0 0;color:#687386;font-size:14px}
 @media(max-width:850px){.campaign-event-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.campaign-events-board{padding:60px 0 72px}}
 @media(max-width:580px){.campaign-events-inner{width:calc(100% - 36px)}.campaign-events-inner>h2{font-size:28px;margin-bottom:28px}.campaign-event-grid{grid-template-columns:1fr;gap:24px}.campaign-event-tabs button{font-size:16px}}
