@@ -2247,3 +2247,9 @@ body.news-detail-open{
 .campaign-event-placeholder p{margin:12px 0 0;color:#687386;font-size:14px}
 @media(max-width:850px){.campaign-event-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.campaign-events-board{padding:60px 0 72px}}
 @media(max-width:580px){.campaign-events-inner{width:calc(100% - 36px)}.campaign-events-inner>h2{font-size:28px;margin-bottom:28px}.campaign-event-grid{grid-template-columns:1fr;gap:24px}.campaign-event-tabs button{font-size:16px}}
+
+
+/* 번호 표시 제거 후 카드와 약속 목록의 간격 정리 */
+.rnd-focus-grid h3{margin-top:0}
+.esg-overview-commitment-list article{grid-template-columns:minmax(0,1fr);gap:0}
+@media(max-width:600px){.esg-overview-commitment-list article{grid-template-columns:minmax(0,1fr);gap:0}}
