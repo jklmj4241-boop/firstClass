@@ -97,11 +97,6 @@
             </div>
         </header>
 <main>
-<section class="ir-hero">
- <div class="ir-container">
-  <h1>투자정보</h1>
- </div>
-</section>
 <section class="ir-overview" id="ir-information">
  <div class="ir-container">
   <div class="ir-section-title">
@@ -126,7 +121,7 @@
 </section>
 <section class="ir-content-section ir-report-section" id="reports">
  <div class="ir-container">
-  <div class="ir-content-heading"><h2>사업보고서</h2><p>총 56건 <i></i> 1 / 6 페이지</p></div>
+  <div class="ir-content-heading"><h2>사업보고서</h2><p class="ir-page-status" data-total="6">총 56건 <i></i> <span>1</span> / 6 페이지</p></div>
   <div class="ir-list-head"><span>자료명</span><span>구분</span></div>
   <div class="ir-document-list">
    <div class="ir-document-row"><strong>2025년 사업보고서</strong><span>사업보고서</span></div>
@@ -140,12 +135,12 @@
    <div class="ir-document-row"><strong>2023년 사업보고서</strong><span>사업보고서</span></div>
    <div class="ir-document-row"><strong>2023년 3분기보고서</strong><span>분기보고서</span></div>
   </div>
-  <nav class="product-pagination ir-pagination" aria-label="사업보고서 페이지"><button class="pagination-arrow" type="button" disabled aria-label="첫 페이지">«</button><button class="pagination-arrow" type="button" disabled aria-label="이전 페이지">‹</button><div class="pagination-numbers"><button class="pagination-number is-active" type="button" aria-current="page">1</button><button class="pagination-number" type="button">2</button><button class="pagination-number" type="button">3</button><button class="pagination-number" type="button">4</button><button class="pagination-number" type="button">5</button><button class="pagination-number" type="button">6</button></div><button class="pagination-arrow" type="button" aria-label="다음 페이지">›</button><button class="pagination-arrow" type="button" aria-label="마지막 페이지">»</button></nav>
+  <nav class="product-pagination ir-pagination" data-ir-pagination="reports" aria-label="사업보고서 페이지"><button class="pagination-arrow" type="button" data-page-action="first" aria-label="첫 페이지">«</button><button class="pagination-arrow" type="button" data-page-action="prev" aria-label="이전 페이지">‹</button><div class="pagination-numbers"></div><button class="pagination-arrow" type="button" data-page-action="next" aria-label="다음 페이지">›</button><button class="pagination-arrow" type="button" data-page-action="last" aria-label="마지막 페이지">»</button></nav><p class="ir-page-empty" hidden>이 페이지의 자료는 현재 포트폴리오 화면에 등록되어 있지 않습니다.</p>
  </div>
 </section>
 <section class="ir-content-section ir-notice-section" id="notices">
  <div class="ir-container">
-  <div class="ir-content-heading"><h2>전자공고</h2><p>총 36건 <i></i> 1 / 4 페이지</p></div>
+  <div class="ir-content-heading"><h2>전자공고</h2><p class="ir-page-status" data-total="4">총 36건 <i></i> <span>1</span> / 4 페이지</p></div>
   <div class="ir-notice-list">
    <div class="ir-notice-row"><time>2026-03-26</time><strong>97기 결산공고</strong><span>전자공고</span></div>
    <div class="ir-notice-row"><time>2026-03-11</time><strong>97기 주주총회 소집공고</strong><span>전자공고</span></div>
@@ -158,7 +153,7 @@
    <div class="ir-notice-row"><time>2022-03-31</time><strong>93기 결산공고</strong><span>전자공고</span></div>
    <div class="ir-notice-row"><time>2022-03-22</time><strong>93기 주주총회 소집공고</strong><span>전자공고</span></div>
   </div>
-  <nav class="product-pagination ir-pagination" aria-label="전자공고 페이지"><button class="pagination-arrow" type="button" disabled aria-label="첫 페이지">«</button><button class="pagination-arrow" type="button" disabled aria-label="이전 페이지">‹</button><div class="pagination-numbers"><button class="pagination-number is-active" type="button" aria-current="page">1</button><button class="pagination-number" type="button">2</button><button class="pagination-number" type="button">3</button><button class="pagination-number" type="button">4</button></div><button class="pagination-arrow" type="button" aria-label="다음 페이지">›</button><button class="pagination-arrow" type="button" aria-label="마지막 페이지">»</button></nav>
+  <nav class="product-pagination ir-pagination" data-ir-pagination="notices" aria-label="전자공고 페이지"><button class="pagination-arrow" type="button" data-page-action="first" aria-label="첫 페이지">«</button><button class="pagination-arrow" type="button" data-page-action="prev" aria-label="이전 페이지">‹</button><div class="pagination-numbers"></div><button class="pagination-arrow" type="button" data-page-action="next" aria-label="다음 페이지">›</button><button class="pagination-arrow" type="button" data-page-action="last" aria-label="마지막 페이지">»</button></nav><p class="ir-page-empty" hidden>이 페이지의 자료는 현재 포트폴리오 화면에 등록되어 있지 않습니다.</p>
  </div>
 </section>
 </main>
@@ -200,5 +195,36 @@
 <script>
 const headerMain=document.querySelector('.header-main'),toggle=document.querySelector('.mobile-menu-toggle'),mobileMenu=document.querySelector('#mobile-menu'),desktop=window.matchMedia('(min-width: 1025px)');
 if(toggle&&mobileMenu){toggle.addEventListener('click',()=>{if(desktop.matches){const opened=headerMain.classList.toggle('mega-menu-open');toggle.setAttribute('aria-expanded',String(opened));}else{const opened=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!opened));mobileMenu.hidden=opened;}});mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobileMenu.hidden=true;toggle.setAttribute('aria-expanded','false');}));}
+</script>
+<script>
+(()=>{
+ document.querySelectorAll('[data-ir-pagination]').forEach(nav=>{
+  const key=nav.dataset.irPagination,section=nav.closest('.ir-content-section');
+  const list=section.querySelector(key==='reports'?'.ir-document-list':'.ir-notice-list');
+  const status=section.querySelector('.ir-page-status span'),empty=section.querySelector('.ir-page-empty');
+  const numbers=nav.querySelector('.pagination-numbers'),total=Number(section.querySelector('.ir-page-status').dataset.total);
+  let current=1;
+  function render(){
+   numbers.innerHTML='';
+   for(let page=1;page<=total;page++){
+    const button=document.createElement('button');button.type='button';
+    button.className='pagination-number'+(page===current?' is-active':'');button.textContent=String(page);
+    button.setAttribute('aria-label',page+'페이지');if(page===current)button.setAttribute('aria-current','page');
+    button.addEventListener('click',()=>{current=page;render();});numbers.appendChild(button);
+   }
+   nav.querySelectorAll('[data-page-action]').forEach(button=>{
+    const action=button.dataset.pageAction;
+    button.disabled=(action==='first'||action==='prev')?current===1:(action==='next'||action==='last')?current===total:false;
+   });
+   status.textContent=String(current);list.hidden=current!==1;empty.hidden=current===1;
+  }
+  nav.querySelectorAll('[data-page-action]').forEach(button=>button.addEventListener('click',()=>{
+   const action=button.dataset.pageAction;
+   if(action==='first')current=1;if(action==='prev')current=Math.max(1,current-1);
+   if(action==='next')current=Math.min(total,current+1);if(action==='last')current=total;render();
+  }));
+  render();
+ });
+})();
 </script>
 </body></html>
