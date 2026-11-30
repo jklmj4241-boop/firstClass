@@ -1967,3 +1967,25 @@ body.news-detail-open{
 .rnd-page .rnd-achievement-grid article:hover{transform:translateY(-3px);border-color:#194689}
 @media(max-width:900px){.rnd-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.rnd-page .rnd-intro-section{padding:68px 0 60px}.rnd-page .rnd-intro-lead{font-size:23px}.rnd-focus-section{padding:62px 0}.rnd-focus-grid{grid-template-columns:1fr;gap:12px}.rnd-focus-grid article{min-height:245px;padding:22px}.rnd-focus-grid h3{margin:30px 0 12px}.rnd-section-nav a{padding:16px 15px;font-size:14px}}
+
+/* 연구개발: 카드와 콘텐츠 모서리를 부드럽게 통일 */
+.rnd-page .rnd-focus-grid article,
+.rnd-page .rnd-achievement-grid article,
+.rnd-page .rnd-strategy-items article,
+.rnd-page .rnd-global-grid article,
+.rnd-page .rnd-network-points span{border-radius:14px}
+.rnd-page .rnd-focus-grid article{overflow:hidden}
+.rnd-page .rnd-achievement-grid article,
+.rnd-page .rnd-strategy-items article,
+.rnd-page .rnd-global-grid article{overflow:hidden}
+.rnd-page .rnd-network-points span{display:inline-flex;align-items:center}
+.rnd-page .rnd-strategy-items article{
+ clip-path:inset(0 100% 0 0);
+ opacity:.35;
+ transition:clip-path .8s cubic-bezier(.22,.75,.25,1),opacity .55s ease;
+ transition-delay:calc(var(--strategy-order,0) * .28s);
+}
+.rnd-page .rnd-strategy-items article.is-visible{clip-path:inset(0 0 0 0);opacity:1}
+@media(prefers-reduced-motion:reduce){
+ .rnd-page .rnd-strategy-items article{clip-path:none;opacity:1;transition:none}
+}
