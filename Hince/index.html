@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HINCE UI 작업물">
+  <title>HINCE | UI 작업물</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 6%;
+      font-family: Arial, "Noto Sans KR", sans-serif;
+      color: #222;
+      background: #fff;
+    }
+    header { margin-bottom: 36px; }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 600;
+      letter-spacing: .08em;
+    }
+    header p { margin: 0; color: #777; font-size: 14px; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #f5f5f5;
+    }
+    @media (max-width: 640px) {
+      body { padding: 32px 5%; }
+      .gallery { grid-template-columns: 1fr; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HINCE</h1>
+    <p>UI WORKS</p>
+  </header>
+
+  <main class="gallery">
+    <img src="img/A-01.png" alt="HINCE 작업 이미지 A-01">
+    <img src="img/A-02.gif" alt="HINCE 작업 이미지 A-02">
+    <img src="img/A-03.png" alt="HINCE 작업 이미지 A-03">
+    <img src="img/B-01.png" alt="HINCE 작업 이미지 B-01">
+    <img src="img/C-01.png" alt="HINCE 작업 이미지 C-01">
+    <img src="img/C-02.gif" alt="HINCE 작업 이미지 C-02">
+    <img src="img/C-03.png" alt="HINCE 작업 이미지 C-03">
+    <img src="img/D-01.png" alt="HINCE 작업 이미지 D-01">
+    <img src="img/E-01.png" alt="HINCE 작업 이미지 E-01">
+    <img src="img/F-01.png" alt="HINCE 작업 이미지 F-01">
+    <img src="img/F-02.gif" alt="HINCE 작업 이미지 F-02">
+    <img src="img/F-03.png" alt="HINCE 작업 이미지 F-03">
+    <img src="img/G-01.png" alt="HINCE 작업 이미지 G-01">
+    <img src="img/H-01.png" alt="HINCE 작업 이미지 H-01">
+    <img src="img/I-01.png" alt="HINCE 작업 이미지 I-01">
+  </main>
+</body>
+</html>
