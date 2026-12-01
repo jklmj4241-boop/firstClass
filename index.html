@@ -34,32 +34,36 @@
       display: block; width: 100%; height: 100%; object-fit: cover;
       object-position: center;
     }
-    .project-info {
-      display: grid;
-      grid-template-columns: minmax(250px, 34%) 1fr;
-      gap: clamp(30px, 5vw, 80px);
-      align-items: start;
-      padding: 46px clamp(24px, 7.5vw, 145px) 54px;
+    .project-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 28px;
+      padding: 34px 5% 58px;
       background: #fff;
     }
-    .project-name {
-      margin: 0 0 28px;
-      font-size: clamp(25px, 2.1vw, 34px);
-      font-weight: 700;
-    }
-    .project-links { display: flex; flex-direction: column; gap: 16px; }
-    .project-links a {
-      width: fit-content;
-      font-size: clamp(17px, 1.55vw, 23px);
-      line-height: 1.5;
+    .project-actions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 64px;
+      padding: 13px 30px;
+      border-radius: 999px;
+      background: #205596;
+      color: #fff;
+      font-size: clamp(17px, 1.6vw, 24px);
+      line-height: 1.35;
+      text-align: center;
       text-decoration: none;
-      text-underline-offset: 5px;
+      transition: background .2s ease, transform .2s ease;
     }
-    .project-links a:hover { color: #ff5214; text-decoration: underline; }
-    .project-description {
-      margin: 0;
-      font-size: clamp(16px, 1.4vw, 22px);
-      line-height: 1.65;
+    .project-actions a:hover {
+      background: #174477;
+      transform: translateY(-2px);
+    }
+    .project-actions a:focus-visible {
+      outline: 3px solid #f8c52b;
+      outline-offset: 4px;
     }
     .project-hince { margin-bottom: 50px; }
     .project-dongwha { padding-top: 0; }
@@ -92,15 +96,9 @@
         <img src="DH/Po/h.png" alt="힌스 세컨 스킨 메쉬 매트 쿠션 상세페이지 디자인">
         <img src="DH/Po/h01.png" alt="힌스 프로젝트 소개 및 작업 설명">
       </div>
-      <div class="project-info">
-        <div>
-          <h2 class="project-name">힌스 (hince)</h2>
-          <div class="project-links">
-            <a href="https://hince.co.kr/product/set-%EC%84%B8%EC%BB%A8-%EC%8A%A4%ED%82%A8-%EB%A9%94%EC%89%AC-%EB%A7%A4%ED%8A%B8-%EC%BF%A0%EC%85%98-%EB%A6%AC%ED%95%84/1012/category/286/display/1/" target="_blank" rel="noopener noreferrer">힌스 (hince) 사이트</a>
-            <a href="https://jklmj4241-boop.github.io/firstClass/Hince/" target="_blank" rel="noopener noreferrer">힌스 (hince) 리디자인 사이트</a>
-          </div>
-        </div>
-        <p class="project-description">힌스의 브랜드 콘셉트와 제품, 공식 웹사이트를 분석하고 브랜드가 전달하는 감성과 디자인 특징을 파악하고 컬러, 타이포그래피, 이미지, 레이아웃 등을 중심으로 레퍼런스를 분석하고 상세페이지 디자인 방향을 구상했습니다. 브랜드의 감성을 시각적으로 표현하는 상세페이지를 제작하고 콘텐츠 구성과 디자인의 완성도를 높였습니다.</p>
+      <div class="project-actions">
+        <a href="https://hince.co.kr/product/set-%EC%84%B8%EC%BB%A8-%EC%8A%A4%ED%82%A8-%EB%A9%94%EC%89%AC-%EB%A7%A4%ED%8A%B8-%EC%BF%A0%EC%85%98-%EB%A6%AC%ED%95%84/1012/category/286/display/1/" target="_blank" rel="noopener noreferrer">힌스 (hince) 사이트</a>
+        <a href="https://jklmj4241-boop.github.io/firstClass/Hince/" target="_blank" rel="noopener noreferrer">힌스 (hince) 리디자인 사이트</a>
       </div>
     </section>
 
@@ -109,15 +107,9 @@
         <img src="DH/Po/d.png" alt="동화약품 웹사이트 리디자인 프로젝트">
         <img src="DH/Po/d01.png" alt="동화약품 프로젝트 소개 및 작업 설명">
       </div>
-      <div class="project-info">
-        <div>
-          <h2 class="project-name">동화약품</h2>
-          <div class="project-links">
-            <a href="https://www.dong-wha.co.kr/dw_main.asp" target="_blank" rel="noopener noreferrer">동화약품 사이트</a>
-            <a href="https://jklmj4241-boop.github.io/firstClass/DongWhaPharmaceutical/index.html" target="_blank" rel="noopener noreferrer">동화약품 리디자인 사이트</a>
-          </div>
-        </div>
-        <p class="project-description">동화약품의 기존 웹사이트를 분석하고 브랜드와 제품, 주요 콘텐츠를 파악하여 리뉴얼 방향을 설정했습니다. 기업의 전통성과 신뢰감을 유지하면서 메인·서브페이지를 기획하고 UI/UX 디자인과 HTML, CSS, JavaScript 구현을 진행했습니다. 제품 검색, 기업소식, 투자정보, 채용안내 등 주요 기능과 페이지를 연결하고 디자인 및 사용성을 개선했습니다.</p>
+      <div class="project-actions">
+        <a href="https://www.dong-wha.co.kr/dw_main.asp" target="_blank" rel="noopener noreferrer">동화약품 사이트</a>
+        <a href="https://jklmj4241-boop.github.io/firstClass/DongWhaPharmaceutical/index.html" target="_blank" rel="noopener noreferrer">동화약품 리디자인 사이트</a>
       </div>
     </section>
 
