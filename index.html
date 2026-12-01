@@ -34,13 +34,24 @@
       display: block; width: 100%; height: 100%; object-fit: cover;
       object-position: center;
     }
+    .project-visual { position: relative; }
     .project-actions {
+      position: absolute;
+      z-index: 2;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 28px;
-      padding: 34px 5% 58px;
-      background: #fff;
+      gap: 14px;
+      padding: 0;
+      background: transparent;
+    }
+    .project-actions-hince {
+      left: 6.5%;
+      top: 39%;
+    }
+    .project-actions-dongwha {
+      left: 6%;
+      top: 43%;
     }
     .project-actions a {
       display: inline-flex;
@@ -82,7 +93,11 @@
     footer { padding: 28px 24px; color: #365883; text-align: center; font-size: 14px; }
     @media (max-width: 760px) {
       .project-info { grid-template-columns: 1fr; gap: 22px; padding-top: 30px; }
-      .project-visual { height: 68vw; min-height: 230px; }
+      .project-visual { height: auto; min-height: 0; }
+      .project-actions { gap: 8px; }
+      .project-actions a { min-height: 38px; padding: 8px 12px; font-size: clamp(10px, 2.5vw, 15px); }
+      .project-actions-hince { left: 6.5%; top: 39%; }
+      .project-actions-dongwha { left: 6%; top: 43%; }
       .project-hince { margin-bottom: 55px; }
       .old-work { padding-top: 60px; padding-bottom: 65px; }
       .work-links { grid-template-columns: 1fr; }
@@ -92,24 +107,22 @@
 <body>
   <main class="page">
     <section class="project project-hince" id="hince">
-      <div class="project-visual">
-        <img src="DH/Po/h.png" alt="힌스 세컨 스킨 메쉬 매트 쿠션 상세페이지 디자인">
-        <img src="DH/Po/h01.png" alt="힌스 프로젝트 소개 및 작업 설명">
-      </div>
-      <div class="project-actions">
-        <a href="https://hince.co.kr/product/set-%EC%84%B8%EC%BB%A8-%EC%8A%A4%ED%82%A8-%EB%A9%94%EC%89%AC-%EB%A7%A4%ED%8A%B8-%EC%BF%A0%EC%85%98-%EB%A6%AC%ED%95%84/1012/category/286/display/1/" target="_blank" rel="noopener noreferrer">힌스 (hince) 사이트</a>
-        <a href="https://jklmj4241-boop.github.io/firstClass/Hince/" target="_blank" rel="noopener noreferrer">힌스 (hince) 리디자인 사이트</a>
+      <div class="project-visual project-visual-hince">
+        <img src="DH/Po/h02.png" alt="힌스 프로젝트 소개 및 상세페이지 디자인">
+        <div class="project-actions project-actions-hince">
+          <a href="https://hince.co.kr/product/set-%EC%84%B8%EC%BB%A8-%EC%8A%A4%ED%82%A8-%EB%A9%94%EC%89%AC-%EB%A7%A4%ED%8A%B8-%EC%BF%A0%EC%85%98-%EB%A6%AC%ED%95%84/1012/category/286/display/1/" target="_blank" rel="noopener noreferrer">힌스 (hince) 사이트</a>
+          <a href="https://jklmj4241-boop.github.io/firstClass/Hince/" target="_blank" rel="noopener noreferrer">힌스 (hince) 리디자인 사이트</a>
+        </div>
       </div>
     </section>
 
     <section class="project project-dongwha" id="dongwha">
-      <div class="project-visual">
-        <img src="DH/Po/d.png" alt="동화약품 웹사이트 리디자인 프로젝트">
-        <img src="DH/Po/d01.png" alt="동화약품 프로젝트 소개 및 작업 설명">
-      </div>
-      <div class="project-actions">
-        <a href="https://www.dong-wha.co.kr/dw_main.asp" target="_blank" rel="noopener noreferrer">동화약품 사이트</a>
-        <a href="https://jklmj4241-boop.github.io/firstClass/DongWhaPharmaceutical/index.html" target="_blank" rel="noopener noreferrer">동화약품 리디자인 사이트</a>
+      <div class="project-visual project-visual-dongwha">
+        <img src="DH/Po/d02.png" alt="동화약품 웹사이트 리디자인 프로젝트">
+        <div class="project-actions project-actions-dongwha">
+          <a href="https://www.dong-wha.co.kr/dw_main.asp" target="_blank" rel="noopener noreferrer">동화약품 사이트</a>
+          <a href="https://jklmj4241-boop.github.io/firstClass/DongWhaPharmaceutical/index.html" target="_blank" rel="noopener noreferrer">동화약품 리디자인 사이트</a>
+        </div>
       </div>
     </section></main>
 </body>
