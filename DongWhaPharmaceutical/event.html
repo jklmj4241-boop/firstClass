@@ -38,6 +38,26 @@
 .event-page-main .campaign-event-ended-overlay{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7);color:#fff;font-size:clamp(24px,2.4vw,34px);font-weight:700;letter-spacing:.08em}
 .event-page-main .campaign-event-ended{cursor:default}
 .event-page-main .campaign-event-ended:hover{transform:none;box-shadow:none;border-color:transparent}
+
+/* 이벤트 목록: 메인처럼 이미지에만 hover 확대 효과 적용 */
+.event-page-main .campaign-event-index-card,
+.event-page-main .campaign-event-index-card:hover{
+  transform:none;
+  border-color:transparent;
+  box-shadow:none;
+}
+.event-page-main .campaign-event-index-image img{
+  transition:transform .3s ease;
+}
+.event-page-main .campaign-event-index-image:hover img{
+  transform:scale(1.025);
+}
+.event-page-main .campaign-event-index-copy{
+  pointer-events:none;
+}
+.event-page-main .campaign-event-ended-overlay{
+  pointer-events:none;
+}
 </style>
 </head>
 <body>
@@ -150,74 +170,50 @@
             <span class="campaign-event-index-copy"><strong>여름휴가를 위한 특별한 이벤트</strong><small>2026.06.26 ~ 2026.07.02</small></span>
           </a>
           <div class="campaign-event-index-card campaign-event-new">
-            <span class="campaign-event-index-image"><img src="DWP-img/image-01.png" alt="새로운 진행 중 이벤트 1"></span>
-            <span class="campaign-event-index-copy"><strong>새로운 이벤트</strong><small>진행 중</small></span>
+            <span class="campaign-event-index-image"><img src="DWP-img/image-01.png" alt="롯데리아 X 동화약품 협업 이벤트"></span>
+            <span class="campaign-event-index-copy"><strong>롯데리아 X 동화약품</strong><small>이벤트 기간 확인 필요</small></span>
           </div>
           <div class="campaign-event-index-card campaign-event-new">
-            <span class="campaign-event-index-image"><img src="DWP-img/image-02.png" alt="새로운 진행 중 이벤트 2"></span>
-            <span class="campaign-event-index-copy"><strong>새로운 이벤트</strong><small>진행 중</small></span>
+            <span class="campaign-event-index-image"><img src="DWP-img/image-02.png" alt="활명수 X 모나미 협업 이벤트"></span>
+            <span class="campaign-event-index-copy"><strong>활명수 X 모나미</strong><small>이벤트 기간 확인 필요</small></span>
           </div>
-          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="새로운 이벤트가 준비 중입니다 1">
-            <span class="campaign-event-index-image campaign-event-placeholder-image"><span class="campaign-event-placeholder-mark" aria-hidden="true">+</span><span class="campaign-event-placeholder-label">NEW EVENT</span></span>
-            <span class="campaign-event-index-copy"><strong>새로운 이벤트가 준비 중입니다</strong><small>COMING SOON</small></span>
-          </div>
-          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="새로운 이벤트가 준비 중입니다 2">
-            <span class="campaign-event-index-image campaign-event-placeholder-image"><span class="campaign-event-placeholder-mark" aria-hidden="true">+</span><span class="campaign-event-placeholder-label">NEW EVENT</span></span>
-            <span class="campaign-event-index-copy"><strong>새로운 이벤트가 준비 중입니다</strong><small>COMING SOON</small></span>
-          </div>
+          
+          
         </div>
       </div>
       <div class="campaign-event-panel" id="event-ended" role="tabpanel" hidden>
         <div class="campaign-event-index-grid">
           <div class="campaign-event-index-card campaign-event-ended" aria-label="종료된 이벤트 1">
             <span class="campaign-event-index-image campaign-event-ended-image">
-              <img src="DWP-img/image01.png" alt="종료된 이벤트 1">
+              <img src="DWP-img/image01.png" alt="동화약품 종료 이벤트">
               <span class="campaign-event-ended-overlay" aria-hidden="true">종료</span>
             </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 1</strong><small>EVENT END</small></span>
+            <span class="campaign-event-index-copy"><strong>동화약품 종료 이벤트 1</strong></span>
           </div>
           <div class="campaign-event-index-card campaign-event-ended" aria-label="종료된 이벤트 2">
             <span class="campaign-event-index-image campaign-event-ended-image">
-              <img src="DWP-img/image02.png" alt="종료된 이벤트 2">
+              <img src="DWP-img/image02.png" alt="동화약품 종료 이벤트">
               <span class="campaign-event-ended-overlay" aria-hidden="true">종료</span>
             </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 2</strong><small>EVENT END</small></span>
+            <span class="campaign-event-index-copy"><strong>동화약품 종료 이벤트 2</strong></span>
           </div>
           <div class="campaign-event-index-card campaign-event-ended" aria-label="종료된 이벤트 3">
             <span class="campaign-event-index-image campaign-event-ended-image">
-              <img src="DWP-img/image03.png" alt="종료된 이벤트 3">
+              <img src="DWP-img/image03.png" alt="동화약품 종료 이벤트">
               <span class="campaign-event-ended-overlay" aria-hidden="true">종료</span>
             </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 3</strong><small>EVENT END</small></span>
+            <span class="campaign-event-index-copy"><strong>동화약품 종료 이벤트 3</strong></span>
           </div>
           <div class="campaign-event-index-card campaign-event-ended" aria-label="종료된 이벤트 4">
             <span class="campaign-event-index-image campaign-event-ended-image">
-              <img src="DWP-img/image04.png" alt="종료된 이벤트 4">
+              <img src="DWP-img/image04.png" alt="활명수 125주년 스탠리 콜라보레이션">
               <span class="campaign-event-ended-overlay" aria-hidden="true">종료</span>
             </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 4</strong><small>EVENT END</small></span>
+            <span class="campaign-event-index-copy"><strong>활명수 X 스탠리 콜라보레이션</strong></span>
           </div>
-          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="종료된 이벤트 이미지 준비 중 5">
-            <span class="campaign-event-index-image campaign-event-placeholder-image">
-              <span class="campaign-event-placeholder-mark" aria-hidden="true">+</span>
-              <span class="campaign-event-placeholder-label">PAST EVENT</span>
-            </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 이미지 준비 중</strong><small>ARCHIVE</small></span>
-          </div>
-          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="종료된 이벤트 이미지 준비 중 6">
-            <span class="campaign-event-index-image campaign-event-placeholder-image">
-              <span class="campaign-event-placeholder-mark" aria-hidden="true">+</span>
-              <span class="campaign-event-placeholder-label">PAST EVENT</span>
-            </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 이미지 준비 중</strong><small>ARCHIVE</small></span>
-          </div>
-          <div class="campaign-event-index-card campaign-event-placeholder" aria-label="종료된 이벤트 이미지 준비 중 7">
-            <span class="campaign-event-index-image campaign-event-placeholder-image">
-              <span class="campaign-event-placeholder-mark" aria-hidden="true">+</span>
-              <span class="campaign-event-placeholder-label">PAST EVENT</span>
-            </span>
-            <span class="campaign-event-index-copy"><strong>종료된 이벤트 이미지 준비 중</strong><small>ARCHIVE</small></span>
-          </div>
+          
+          
+          
         </div>
       </div>
     </div>
