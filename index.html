@@ -17,14 +17,14 @@
     body {
       margin: 0;
       color: #171717;
-      background: #fffdf8;
+      background: #fff;
       font-family: "Pretendard", Arial, sans-serif;
       word-break: keep-all;
     }
     a { color: inherit; }
-    .page { width: min(100%, 1920px); margin: 0 auto; overflow: hidden; }
+    .page { width: 100%; max-width: none; margin: 0; overflow: hidden; }
     .project {
-      position: relative; padding: 0 0 80px; background: #fff;
+      position: relative; margin: 0; padding: 0; background: #fff;
     }
     .project-visual {
       height: clamp(280px, 56.25vw, 900px); overflow: hidden;
@@ -76,17 +76,23 @@
       outline: 3px solid #f8c52b;
       outline-offset: 4px;
     }
-    .project-hince { margin-bottom: 50px; }
+    .project-hince { margin: 0; }
     .project-dongwha { padding-top: 0; }
     .project-visual {
+      display: block;
+      width: 100%;
       height: auto;
-      overflow: visible;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
       background: #fff;
     }
     .project-visual img {
       display: block;
       width: 100%;
+      max-width: none;
       height: auto;
+      margin: 0;
       object-fit: contain;
     }
     .old-work { display: none; }
@@ -98,7 +104,7 @@
       .project-actions a { min-height: 38px; padding: 8px 12px; font-size: clamp(10px, 2.5vw, 15px); }
       .project-actions-hince { left: 6.5%; top: 39%; }
       .project-actions-dongwha { left: 6%; top: 43%; }
-      .project-hince { margin-bottom: 55px; }
+      .project-hince { margin: 0; }
       .old-work { padding-top: 60px; padding-bottom: 65px; }
       .work-links { grid-template-columns: 1fr; }
     }
